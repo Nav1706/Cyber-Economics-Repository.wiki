@@ -22,12 +22,8 @@ The code in this repository can be used to do the following:
 ## Where to get it
 The source code is currently hosted on GitHub at: https://github.com/CyberEconomics/Cyber-Economics-Repository
 
-## Dependencies
+ [StackOverflow](https://stackoverflow.com/questions/tagged/pandas)
 
-## Installation from Sources
-
-## Getting Help
-For usage questions, the best place to go to is [StackOverflow](https://stackoverflow.com/questions/tagged/pandas). Further, general questions and discussions can also take place at ...
 
 ## Contributing to the repository
 All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
