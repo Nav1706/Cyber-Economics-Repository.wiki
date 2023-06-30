@@ -8,7 +8,7 @@ The repository is meant to be a source for modeling cyber damages, targeted at a
 
 ## Table of Contents
 * [Main Features](#main-features)
-* Item 2
+* [Where to get it](#where-to-get-it)
 * Item 3
 * Item 4
 
