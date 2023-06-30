@@ -26,11 +26,6 @@ The source code is currently hosted on GitHub at: https://github.com/CyberEconom
 
 ## Installation from Sources
 
-## License
-
-## Documentation
-The official documentation is hosted on...
-
 ## Getting Help
 For usage questions, the best place to go to is [StackOverflow](https://stackoverflow.com/questions/tagged/pandas). Further, general questions and discussions can also take place at ...
 
